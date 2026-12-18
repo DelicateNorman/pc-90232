@@ -1,0 +1,4 @@
+k, K, depth, forced-area bit length: 768 2 3 1012
+k, K, depth, forced-area bit length: 768 3 2 1107
+k, K, depth, forced-area bit length: 768 4 2 1139
+layouts: 216 changed margins detected: 77
